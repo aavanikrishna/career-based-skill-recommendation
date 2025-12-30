@@ -10,7 +10,7 @@ try:
     skills_collection = db["skills"]
     careers_collection = db["careers"]
 
-    # Check connection
+    # Check connections
     server_status = client.admin.command("ping")
     print("Database Connected Successfully")
 
